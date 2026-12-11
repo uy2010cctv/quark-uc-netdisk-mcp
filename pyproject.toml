@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "quark-uc-netdisk-mcp"
+version = "1.0.0"
+description = "Zero-dependency local MCP Server for Quark Netdisk (夸克网盘) and UC Netdisk (UC网盘)"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+authors = [{ name = "Kris Fang" }]
+keywords = ["mcp", "mcp-server", "quark", "uc", "netdisk", "clouddrive", "claude", "cursor"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+]
+
+[project.urls]
+Homepage = "https://github.com/uy2010cctv/quark-uc-netdisk-mcp"
+Repository = "https://github.com/uy2010cctv/quark-uc-netdisk-mcp"
+Issues = "https://github.com/uy2010cctv/quark-uc-netdisk-mcp/issues"
+
+[project.scripts]
+quark-uc-netdisk-mcp = "server:main"
+
+[tool.setuptools]
+py-modules = ["server"]
